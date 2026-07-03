@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <title>jQuery AJAX Method</title>
+
+    
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+
+<body>
+
+    <h1>jQuery $.ajax() Example</h1>
+
+    <div id="result">
+        Click the button to load data.
+    </div>
+
+    <br>
+
+    <button id="btnLoad">Load Data</button>
+
+    <script>
+        $(document).ready(function () {
+
+            $("#btnLoad").click(function () {
+
+                $.ajax({
+                    url: "/Assets/extra-data/ajax-method-data.txt",
+                    type: "GET",
+
+                    success: function (response) {
+                        $("#result").html(response);
+                    },
+
+                    error: function () {
+                        $("#result").html("Error loading data!");
+                    }
+                });
+
+            });
+
+        });
+    </script>
+
+</body>
+
+</html>

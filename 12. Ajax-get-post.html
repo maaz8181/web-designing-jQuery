@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <title>AJAX get() and post()</title>
+
+    <!-- jQuery CDN -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+
+<body>
+
+    <h1>jQuery AJAX get() and post() Example</h1>
+
+    <p id="demo">
+        Click a button to send an AJAX request.
+    </p>
+
+    <button id="btnGet">GET Request</button>
+    <button id="btnPost">POST Request</button>
+
+    <script>
+        $(document).ready(function () {
+
+            $("#btnGet").click(function () {
+
+                $.get(
+                    "https://jsonplaceholder.typicode.com/posts/1",
+                    function (response) {
+
+                        $("#demo").html(
+                            "<b>Title:</b> " + response.title
+                        );
+
+                    }
+                );
+
+            });
+
+            $("#btnPost").click(function () {
+
+                $.post(
+                    "https://jsonplaceholder.typicode.com/posts",
+                    {
+                        title: "JavaScript",
+                        body: "Learning jQuery AJAX",
+                        userId: 1
+                    },
+                    function (response) {
+
+                        $("#demo").html(
+                            "New Post ID: " + response.id
+                        );
+
+                    }
+                );
+
+            });
+
+        });
+    </script>
+
+</body>
+
+</html>

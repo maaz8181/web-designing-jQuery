@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <title>Add Elements</title>
+
+    
+    <script src="/Assets/js/jquery-3.7.1.min.js"></script>
+</head>
+
+<body>
+
+    <h1>jQuery Add Elements Example</h1>
+
+    <p id="demo">
+        Welcome to jQuery
+    </p>
+
+    <button id="btnAppend">Append</button>
+    <button id="btnPrepend">Prepend</button>
+    <button id="btnBefore">Before</button>
+    <button id="btnAfter">After</button>
+
+    <script>
+        $(document).ready(function () {
+
+            $("#btnAppend").click(function () {
+                $("#demo").append(" <b>Appended Text</b>");
+            });
+
+            $("#btnPrepend").click(function () {
+                $("#demo").prepend("<b>Prepended Text </b>");
+            });
+
+            $("#btnBefore").click(function () {
+                $("#demo").before("<p>This paragraph is added before.</p>");
+            });
+
+            $("#btnAfter").click(function () {
+                $("#demo").after("<p>This paragraph is added after.</p>");
+            });
+
+        });
+    </script>
+
+</body>
+
+</html>

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <title>Get Content and Attributes</title>
+
+    
+    <script src="/Assets/js/jquery-3.7.1.min.js"></script>
+</head>
+
+<body>
+
+    <h1>jQuery Get Methods Example</h1>
+
+    <p id="textPara">
+        Welcome to <b>jQuery</b>
+    </p>
+
+    <input type="text" id="name" value="Maaz">
+
+    <br><br>
+
+    <a href="https://www.google.com" id="link">
+        Google
+    </a>
+
+    <br><br>
+
+    <button id="btnText">Get Text</button>
+    <button id="btnHtml">Get HTML</button>
+    <button id="btnValue">Get Value</button>
+    <button id="btnAttr">Get Attribute</button>
+
+    <script>
+        $(document).ready(function () {
+
+            $("#btnText").click(function () {
+                alert($("#textPara").text());
+            });
+
+            $("#btnHtml").click(function () {
+                alert($("#textPara").html());
+            });
+
+            $("#btnValue").click(function () {
+                alert($("#name").val());
+            });
+
+            $("#btnAttr").click(function () {
+                alert($("#link").attr("href"));
+            });
+
+        });
+    </script>
+
+</body>
+
+</html>

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <title>jQuery noConflict() Method</title>
+
+    
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+    <script>
+        $.noConflict();
+
+        jQuery(document).ready(function () {
+
+            jQuery("#btn").click(function () {
+
+                jQuery("#demo").text(
+                    "The noConflict() method is working!"
+                );
+
+            });
+
+        });
+    </script>
+
+</head>
+
+<body>
+
+    <h1>jQuery noConflict() Method</h1>
+
+    <p id="demo">
+        Click the button below.
+    </p>
+
+    <button id="btn">
+        Click Me
+    </button>
+
+</body>
+
+</html>

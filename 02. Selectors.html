@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <title>jQuery Selectors</title>
+
+    <!-- jQuery CDN -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+
+<body>
+
+    <h1>jQuery Selectors Example</h1>
+
+    <p>This is paragraph 1</p>
+    <p>This is paragraph 2</p>
+
+    <p id="demo">This is a special paragraph (ID selector)</p>
+
+    <p class="test">This is class selector example</p>
+
+    <button id="btn1">Hide All Paragraphs</button>
+    <button id="btn2">Change ID Text</button>
+    <button id="btn3">Change Class Text</button>
+
+    <script>
+        $(document).ready( () => {
+
+            // Element selector
+            $("#btn1").click( () => {
+                $("p").hide();
+            });
+
+            // ID selector
+            $("#btn2").click( () => {
+                $("#demo").text("ID selector worked!");
+            });
+
+            // Class selector
+            $("#btn3").click( () => {
+                $(".test").text("Class selector worked!");
+            });
+
+        });
+    </script>
+
+</body>
+
+</html>

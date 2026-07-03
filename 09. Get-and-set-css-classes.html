@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <title>Get and Set CSS Classes</title>
+
+    
+    <script src="/Assets/js/jquery-3.7.1.min.js"></script>
+
+    <style>
+        .highlight {
+            background-color: yellow;
+            color: red;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>jQuery Get and Set CSS Classes</h1>
+
+    <p id="demo">
+        Welcome to jQuery
+    </p>
+
+    <button id="btnAdd">Add Class</button>
+    <button id="btnRemove">Remove Class</button>
+    <button id="btnToggle">Toggle Class</button>
+    <button id="btnCheck">Has Class?</button>
+
+    <script>
+        $(document).ready(function () {
+
+            $("#btnAdd").click(function () {
+                $("#demo").addClass("highlight");
+            });
+
+            $("#btnRemove").click(function () {
+                $("#demo").removeClass("highlight");
+            });
+
+            $("#btnToggle").click(function () {
+                $("#demo").toggleClass("highlight");
+            });
+
+            $("#btnCheck").click(function () {
+
+                if ($("#demo").hasClass("highlight")) {
+                    alert("The paragraph has the 'highlight' class.");
+                }
+                else {
+                    alert("The paragraph does not have the 'highlight' class.");
+                }
+
+            });
+
+        });
+    </script>
+
+</body>
+
+</html>

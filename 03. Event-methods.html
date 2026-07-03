@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <title>jQuery Event Methods</title>
+
+    
+    <script src="/Assets/js/jquery-3.7.1.min.js"></script>
+</head>
+
+<body>
+
+    <h1>jQuery Event Methods Example</h1>
+
+    <p id="demo">Watch me change using events</p>
+
+    <button id="clickBtn">Click Me</button>
+    <button id="dblBtn">Double Click Me</button>
+
+    <script>
+        $(document).ready(function () {
+
+            // click event
+            $("#clickBtn").click(function () {
+                $("#demo").text("Button clicked!");
+            });
+
+            // double click event
+            $("#dblBtn").dblclick(function () {
+                $("#demo").text("Button double-clicked!");
+            });
+
+            // mouse enter event
+            $("#demo").mouseenter(function () {
+                $(this).css("color", "blue");
+            });
+
+            // mouse leave event
+            $("#demo").mouseleave(function () {
+                $(this).css("color", "black");
+            });
+
+        });
+    </script>
+
+</body>
+
+</html>

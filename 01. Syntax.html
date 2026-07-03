@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>jQuery Syntax</title>
+    <script src="/Assets/js/jquery-3.7.1.min.js"></script>
+</head>
+
+<body>
+    <h2 id="demo">Hello World</h2>
+    <button id="btn">Click Me</button>
+
+    <script>
+        $(document).ready( () => {
+            $("#btn").click( () => {
+                $("#demo").text("Text Changed using jQuery");
+            });
+        });
+    </script>
+
+</body>
+
+</html>

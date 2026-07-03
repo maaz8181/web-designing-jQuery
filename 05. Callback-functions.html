@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <title>jQuery Callback Functions</title>
+
+   
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+    <style>
+        #box {
+            width: 250px;
+            height: 100px;
+            background-color: lightgreen;
+            text-align: center;
+            line-height: 100px;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>jQuery Callback Function Example</h1>
+
+    <button id="btn">Hide Box</button>
+
+    <div id="box">
+        Hello jQuery
+    </div>
+
+    <script>
+        $(document).ready(function () {
+
+            $("#btn").click(function () {
+
+                $("#box").hide(2000, () => {
+
+                    alert("The box has been hidden successfully!");
+
+                });
+
+            });
+
+        });
+    </script>
+
+</body>
+
+</html>

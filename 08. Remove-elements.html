@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <title>Remove Elements</title>
+
+    
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+
+<body>
+
+    <h1>jQuery Remove Elements Example</h1>
+
+    <ul id="studentList">
+        <li>Maaz</li>
+        <li>Ali</li>
+        <li>Ahmed</li>
+        <li>John</li>
+    </ul>
+
+    <br>
+
+    <button id="btnEmpty">Clear Student List</button>
+    <button id="btnRemove">Remove Student List</button>
+
+    <script>
+        $(document).ready(function () {
+
+            // Removes only the list items
+            $("#btnEmpty").click(function () {
+                $("#studentList").empty();
+            });
+
+            // Removes the entire unordered list
+            $("#btnRemove").click(function () {
+                $("#studentList").remove();
+            });                                                                                                                          
+
+        });
+    </script>
+
+</body>
+
+</html>                                                                                                                                                                                                                                                                                                                         
